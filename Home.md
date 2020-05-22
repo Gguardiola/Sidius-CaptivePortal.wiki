@@ -1,4 +1,10 @@
-**Welcome to the Sidius-CaptivePortal wiki!**
+**Welcome to the SIDIUS PROJECT wiki!**
+
+<img src="https://i.imgur.com/T9C9bPc.png" alt="jgteklogo">
+
+From here you can follow the two ways to install our captive portal. Remember that if you have any issue you can report it in the issues tab or look for it in common issues.
+
+**We hope that you have a good and easy experience!**
 
 
 
