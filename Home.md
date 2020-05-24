@@ -2,7 +2,7 @@
 
 <img src="https://i.imgur.com/T9C9bPc.png" alt="jgteklogo">
 
-From here you can follow the two ways to install our captive portal. Remember that if you have any issue you can report it in the issues tab or look for it in common issues.
+From here you can follow the two ways to install our captive portal. Remember that if you have any issue you can report it in the issues tab or look for it in common issues section.
 
 **We hope that you have a good and easy experience!**
 
